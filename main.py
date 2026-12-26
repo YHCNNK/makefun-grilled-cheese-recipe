@@ -36,3 +36,4 @@ if __name__ == "__main__":
 # the stove-side closing scene: mayo-outside trick + two cheeses with
 # distinct jobs + timed low heat under a lid + "foot-long pull" as the
 # image that makes a stranger get up and cook it now. 181/200 characters.
+# Tester verified 2026-12-26: output is 181 chars, exit 0, unchanged.
